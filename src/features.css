@@ -1,0 +1,113 @@
+.features-dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.feature-card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.2s;
+  cursor: pointer;
+  text-align: center;
+}
+.feature-card:hover {
+  transform: scale(1.03);
+}
+.features-dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.feature-card {
+  background: white;
+  border: 2px solid #007bff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+  margin-bottom: 0.5rem;
+  color: #004b8d;
+}
+
+.feature-card p {
+  font-size: 1rem;
+  color: #555;
+}
+.feature-section {
+  padding: 2rem;
+  text-align: center;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.feature-card-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.06);
+  transition: transform 0.2s;
+}
+.feature-card-box:hover {
+  transform: scale(1.02);
+}
+.primary-btn {
+  background: #004b8d;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.progress-bar {
+  background: #eee;
+  height: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 0.5rem 0;
+}
+.filled {
+  background: #28a745;
+  height: 100%;
+}
+.label {
+  padding: 4px 8px;
+  font-size: 0.85rem;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+.label.red {
+  background: #f87171;
+  color: white;
+}
+.label.orange {
+  background: #fb923c;
+  color: white;
+}
+.input-field {
+  padding: 8px;
+  width: 80%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}

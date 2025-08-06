@@ -1,0 +1,344 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+nav {
+  background: #004b8d;
+  padding: 1rem 2rem;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 3rem;
+  background: #eef4ff;
+}
+
+.hero img {
+  width: 45%;
+  border-radius: 10px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.hero-text button {
+  padding: 0.7rem 1.5rem;
+  background: #004b8d;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.card p {
+  margin-top: 0.5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #ddd;
+  margin-top: 3rem;
+}
+.modal {
+  /* Removed display:none */
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+
+  /* Add these to center modal content */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.modal-content {
+  background-color: #fff;
+  /* removed margin */
+  padding: 2rem;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+  position: relative;
+}
+
+
+.modal-content input {
+  width: 90%;
+  padding: 0.6rem;
+  margin: 0.5rem 0;
+}
+
+.modal-content button {
+  padding: 0.6rem 1.2rem;
+  background-color: #004b8d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.close {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 24px;
+  cursor: pointer;
+}
+.welcome-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3rem;
+  background: #eef4ff;
+}
+
+.welcome-text {
+  max-width: 50%;
+}
+
+.welcome-text h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.welcome-text p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.welcome-img img {
+  max-width: 400px;
+  border-radius: 10px;
+}
+.link-button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: inherit;
+  padding: 0;
+}
+.center-form, .center-section { text-align: center; margin: 2rem; }
+.budget-table { width: 100%; max-width: 600px; margin: auto; border-collapse: collapse; }
+.budget-table th, .budget-table td { border: 1px solid #ccc; padding: 8px; }
+.goal-card { border: 1px solid #ddd; padding: 1rem; margin: 1rem auto; width: 90%; max-width: 400px; }
+.progress-bar { background:#eee; height:12px; border-radius:6px; overflow:hidden; }
+.filled { background:green; height:100%; }
+.features-container { padding: 2rem; display: grid; gap:2rem; }
+.try-demo {
+  padding: 2rem;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.demo-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem auto;
+  max-width: 500px;
+  text-align: left;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.demo-card input {
+  margin: 0.5rem;
+  padding: 0.5rem;
+  width: 40%;
+}
+
+.demo-card button {
+  margin-top: 0.5rem;
+}
+
+.try-demo-button {
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  background: #007bff;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #eee;
+  margin-top: 0.25rem;
+  border-radius: 5px;
+}
+
+.filled {
+  height: 100%;
+  background: #28a745;
+  border-radius: 5px;
+}
+
+input {
+  width: 250px;     /* 👈 Makes input wide enough for multiple digits */
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.info-box {
+  background: linear-gradient(to right, #f0f9ff, #dbeafe);
+  border: 2px solid #3b82f6;
+  border-radius: 15px;
+  padding: 25px 30px;
+  margin: 2rem auto;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.info-box h2 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.info-box p {
+  color: #374151;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+.feature-section {
+  background: white;
+  border-radius: 10px;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.action-btn {
+  background-color: #004b8d;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  margin: 1rem 0;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.status-over {
+  color: red;
+  font-weight: bold;
+}
+
+.status-good {
+  color: green;
+}
+
+.goal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.bill-list {
+  padding-left: 1.2rem;
+}
+
+.bill-overdue {
+  color: red;
+  font-weight: bold;
+}
+
+.switch-toggle {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 30px;
+}
+
+.switch-toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background-color: #ccc;
+  border-radius: 30px;
+  top: 0; left: 0;
+  right: 0; bottom: 0;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 22px; width: 22px;
+  left: 4px; bottom: 4px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background-color: #004b8d;
+}
+
+input:checked + .slider:before {
+  transform: translateX(28px);
+}
+
+
